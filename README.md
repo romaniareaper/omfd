@@ -1,2 +1,0 @@
-# omfd
-omfd bot
